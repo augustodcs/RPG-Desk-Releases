@@ -1,0 +1,34 @@
+RPG DESK — LICENÇA PROPRIETÁRIA DE SOFTWARE
+Copyright (c) 2026 Daniel Augusto de Campos da Silva. Todos os direitos reservados.
+
+Este software, incluindo binários compilados, interface gráfica, ativos visuais
+originais, arquitetura, banco de dados e documentação ("Software"), é propriedade
+intelectual exclusiva de Daniel Augusto de Campos da Silva.
+
+TERMOS E RESTRIÇÕES:
+1. Direitos Autorais: Todos os direitos patrimoniais e morais sobre o Software são
+   reservados ao titular acima identificado, nos termos da Lei nº 9.609/1998
+   (Lei de Software), Lei nº 9.610/1998 (Lei de Direitos Autorais) e tratados
+   internacionais aplicáveis.
+2. Uso Autorizado: É concedido ao usuário final o direito limitado, não exclusivo
+   e intransferível de instalar e executar os binários oficiais não adulterados
+   do Software para hospedar ou participar de sessões de RPG de mesa.
+3. Proibições: Sem autorização prévia e por escrito do titular, é estritamente proibido:
+   (a) copiar, redistribuir, vender, sublicenciar, alugar ou publicar versões
+       modificadas ou compilados não oficiais do Software;
+   (b) realizar engenharia reversa, descompilação, remoção de avisos de direitos
+       autorais ou adulteração das verificações de integridade do Software;
+   (c) extrair código-fonte, marcas ou identidade visual para produtos derivados.
+4. Componentes de Terceiros: Bibliotecas de código aberto incorporadas aos binários
+   seguem suas respectivas licenças permissivas conforme listado no arquivo
+   THIRD-PARTY-LICENSES.txt que acompanha a distribuição.
+5. Isenção de Garantia: O Software é fornecido "NO ESTADO EM QUE SE ENCONTRA"
+   ("AS IS"), sem garantias expressas ou implícitas de qualquer natureza.
+
+-------------------------------------------------------------------------------
+ENGLISH SUMMARY:
+Copyright (c) 2026 Daniel Augusto de Campos da Silva. All rights reserved.
+Unauthorized copying, modification, reverse engineering, redistribution, or
+tampering of this Software or its binaries is strictly prohibited without prior
+written permission from the copyright holder. Third-party open-source notices
+are provided in THIRD-PARTY-LICENSES.txt.
