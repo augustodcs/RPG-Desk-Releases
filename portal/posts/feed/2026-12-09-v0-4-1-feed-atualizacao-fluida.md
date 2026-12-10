@@ -6,7 +6,7 @@ category: feed
 updateBadge: FEATURE UPGRADE
 version: 0.4.1
 relatedPostId: v0-4-1-atualizacao-fluida-changelog
-pinned: true
+pinned: false
 publishedAt: 2026-12-09T23:50:00-03:00
 ---
 A **v0.4.1** deixa o uso diário do **RPG Desk** ainda mais ágil: a área **Novidades** agora abre direto no **Feed & Devlog**, e atualizar a plataforma por dentro do app ficou transparente do início ao fim, com recarregamento inteligente de cache e reinício em um clique!

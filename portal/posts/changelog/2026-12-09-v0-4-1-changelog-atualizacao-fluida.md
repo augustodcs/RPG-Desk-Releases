@@ -6,7 +6,7 @@ category: changelog
 updateBadge: FEATURE UPGRADE
 version: 0.4.1
 relatedPostId: v0-4-1-feed-atualizacao-fluida
-pinned: true
+pinned: false
 publishedAt: 2026-12-09T23:50:00-03:00
 ---
 Confira em detalhes tudo o que mudou na **v0.4.1**, como essas melhorias impactam suas sessões e onde acessar cada opção na plataforma.
