@@ -125,21 +125,52 @@ export function parseMarkdownPost(rawContent, fileName) {
   };
 }
 
+function collectMarkdownFilesRecursive(rootDir, currentDir = rootDir) {
+  const entries = fs.readdirSync(currentDir, { withFileTypes: true });
+  const results = [];
+
+  for (const entry of entries) {
+    if (entry.name.startsWith('_') || entry.name.startsWith('.')) continue;
+    const fullPath = path.join(currentDir, entry.name);
+    if (entry.isDirectory()) {
+      results.push(...collectMarkdownFilesRecursive(rootDir, fullPath));
+    } else if (
+      entry.isFile() &&
+      entry.name.endsWith('.md') &&
+      entry.name.toLowerCase() !== 'readme.md'
+    ) {
+      const relPath = path.relative(rootDir, fullPath).split(path.sep).join('/');
+      results.push(relPath);
+    }
+  }
+
+  return results.sort();
+}
+
 export function buildPortalIndex(targetPostsDir = postsDir, targetOutPath = outPath) {
   fs.mkdirSync(targetPostsDir, { recursive: true });
-  const files = fs
-    .readdirSync(targetPostsDir)
-    .filter((f) => f.endsWith('.md') && !f.startsWith('_') && f.toLowerCase() !== 'readme.md')
-    .sort();
+  const files = collectMarkdownFilesRecursive(targetPostsDir);
 
   const seenIds = new Set();
   const posts = [];
 
-  for (const file of files) {
-    const raw = fs.readFileSync(path.join(targetPostsDir, file), 'utf8');
-    const parsed = parseMarkdownPost(raw, file);
+  for (const relFile of files) {
+    const raw = fs.readFileSync(path.join(targetPostsDir, relFile), 'utf8');
+    const parsed = parseMarkdownPost(raw, relFile);
+
+    if (relFile.startsWith('feed/') && parsed.category !== 'feed') {
+      throw new Error(
+        `[${relFile}] Arquivos dentro de portal/posts/feed/ devem usar category: "feed" (encontrado "${parsed.category}").`
+      );
+    }
+    if (relFile.startsWith('changelog/') && parsed.category !== 'changelog') {
+      throw new Error(
+        `[${relFile}] Arquivos dentro de portal/posts/changelog/ devem usar category: "changelog" (encontrado "${parsed.category}").`
+      );
+    }
+
     if (seenIds.has(parsed.id)) {
-      throw new Error(`ID duplicado detectado em portal/posts: "${parsed.id}" (${file})`);
+      throw new Error(`ID duplicado detectado em portal/posts: "${parsed.id}" (${relFile})`);
     }
     seenIds.add(parsed.id);
     posts.push(parsed);
