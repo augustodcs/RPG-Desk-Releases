@@ -1,7 +1,33 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-10T01:08:00.000Z",
+  "generatedAt": "2026-12-10T02:50:00.000Z",
   "posts": [
+    {
+      "id": "v0-4-1-atualizacao-fluida-changelog",
+      "title": "Atualização Fluida, Limpeza de Cache & Feed em Destaque",
+      "subtitle": "Atualize sem fechar manualmente o aplicativo e acompanhe as novidades direto no Feed",
+      "category": "changelog",
+      "updateBadge": "FEATURE UPGRADE",
+      "version": "0.4.1",
+      "pinned": true,
+      "publishedAt": "2026-12-10T02:50:00.000Z",
+      "coverImageUrl": null,
+      "relatedPostId": "v0-4-1-feed-atualizacao-fluida",
+      "bodyMarkdown": "Confira em detalhes tudo o que mudou na **v0.4.1**, como essas melhorias impactam suas sessões e onde acessar cada opção na plataforma.\n\n## Melhorias Aplicadas\n\n- **Portal `Novidades` priorizando o `Feed & Devlog` (`Novidades` no menu lateral):**\n  - **O que mudou:** ao entrar em **Novidades**, a aba principal exibida passa a ser **Feed & Devlog**, destacando comunicados frequentes, eventos e bastidores, mantendo a aba **Changelogs Oficiais** ao lado para consultas detalhadas. Postagens de atualização no Feed agora trazem botão e link direto para o respectivo Changelog.\n  - **Impacto na usabilidade:** você enxerga novidades ativas de primeira sem precisar alternar abas, e navega entre o resumo comercial e as notas detalhadas com um clique.\n- **Feedback em Tempo Real, Limpeza de Cache e Reinício na Atualização (`Configurações -> Sobre` e `Mini Console`):**\n  - **O que mudou:** ao clicar em **Atualizar com Backup** em **Configurações → Sobre**, o cartão passa a exibir um indicador animado em tempo real com cada etapa da atualização e do reinício do serviço. Também foram adicionados os botões **Recarregar (Limpar Cache)** e **Reiniciar Aplicativo** (além de **Recarregar Cache** no Mini Console).\n  - **Impacto e como usar:** após aplicar uma atualização dentro da plataforma, você não precisa mais fechar e abrir o aplicativo manualmente na bandeja para enxergar as mudanças — basta clicar em **Recarregar (Limpar Cache)** para limpar arquivos em cache do aplicativo/navegador ou em **Reiniciar Aplicativo** para reiniciar a janela carregando a versão mais recente do servidor.\n- **Revisão completa do Campo de Treinamento e Boas-vindas (`Campo de Treinamento` e tour de primeiro acesso):**\n  - **O que mudou:** o tour inicial do menu lateral passou a apresentar **Novidades** e **Configurações**, e os guias em **Campo de Treinamento** foram atualizados com o fluxo atual de **Meu Arsenal**, **Novidades**, **Central de Notificações**, cômodos cobertos/descobertos, brechas por trecho em paredes, seleção fixa e alternador visual do feixe de luz."
+    },
+    {
+      "id": "v0-4-1-feed-atualizacao-fluida",
+      "title": "Atualização Fluida, Limpeza de Cache & Feed em Destaque",
+      "subtitle": "Atualize sem fechar manualmente o aplicativo e acompanhe as novidades direto no Feed",
+      "category": "feed",
+      "updateBadge": "FEATURE UPGRADE",
+      "version": "0.4.1",
+      "pinned": true,
+      "publishedAt": "2026-12-10T02:50:00.000Z",
+      "coverImageUrl": null,
+      "relatedPostId": "v0-4-1-atualizacao-fluida-changelog",
+      "bodyMarkdown": "A **v0.4.1** deixa o uso diário do **RPG Desk** ainda mais ágil: a área **Novidades** agora abre direto no **Feed & Devlog**, e atualizar a plataforma por dentro do app ficou transparente do início ao fim, com recarregamento inteligente de cache e reinício em um clique!\n\n## Destaques rápidos\n\n- **Feed & Devlog em primeiro plano:** acesse novidades, eventos e prévias imediatamente ao abrir **Novidades**, com atalho direto em cada anúncio para o Changelog completo.\n- **Atualização sem mistérios:** acompanhe o progresso etapa por etapa na tela, recarregue limpando caches antigos ou reinicie o aplicativo direto do card.\n- **Campo de Treinamento revisado:** tutoriais e tour inicial atualizados com **Novidades**, **Notificações**, **Meu Arsenal** e os controles mais recentes do mapa.\n\n[Ler Changelog Completo (v0.4.1)](#post=v0-4-1-atualizacao-fluida-changelog)"
+    },
     {
       "id": "v0-4-0-central-de-novidades",
       "title": "Central de Novidades & Nova Identidade RPG Desk",
@@ -9,10 +35,24 @@
       "category": "changelog",
       "updateBadge": "FEATURE ADDITION",
       "version": "0.4.0",
-      "pinned": true,
+      "pinned": false,
       "publishedAt": "2026-12-10T01:08:00.000Z",
       "coverImageUrl": null,
-      "bodyMarkdown": "A versão **v0.4.0** inaugura um canal direto entre o desenvolvimento do **RPG Desk** e a sua mesa de jogo! Agora você acompanha tudo o que está chegando à plataforma sem precisar sair do app.\n\n## O que há de novo\n\n- **Novo Portal \"Novidades\" no menu lateral:** encontre em um só lugar os **Changelogs Oficiais** de cada versão e o **Feed & Devlog** com prévias de recursos em andamento, eventos e comunicados para a comunidade.\n- **Atualizações ao vivo:** o portal se sincroniza automaticamente quando há novos comunicados e envia um aviso na sua Central de Notificações sempre que uma novidade for publicada — mantendo leitura offline das postagens já carregadas.\n- **Comparação rápida com sua versão instalada:** veja facilmente se o seu servidor já está na versão anunciada ou se já existe uma atualização pronta para baixar.\n- **Nova identidade oficial:** a logo clássica da mesa e do d20 agora carrega oficialmente o emblema **RPG DESK** gravado em destaque na aplicação, no instalador e nos banners de lançamento.\n- **Acesso rápido nas Configurações:** na aba **Sobre**, adicionamos um atalho direto para abrir o Portal de Changelogs & Novidades a qualquer momento.\n\nReúna seu grupo, confira as novidades direto na plataforma e prepare as próximas sessões!"
+      "relatedPostId": "v0-4-0-feed-central-de-novidades",
+      "bodyMarkdown": "A versão **v0.4.0** introduziu o portal nativo de novidades dentro do **RPG Desk** e consolidou a nova identidade visual oficial da plataforma em todas as janelas, ícones e instaladores.\n\n## Recursos Adicionados e Impacto na Plataforma\n\n- **Nova seção `Novidades` no menu lateral esquerdo (posicionada acima de `Social`):**\n  - **Onde acessar:** abra o menu lateral esquerdo e clique em **Novidades**, ou acesse o atalho **Ver Portal de Changelogs & Novidades** dentro de **Configurações → Sobre**.\n  - **Como usar:** alterne entre as abas **Feed & Devlog** (comunicados frequentes, eventos e bastidores) e **Changelogs Oficiais** (detalhamento das versões entregues), filtre pelos selos de tipo (`MAJOR UPDATE`, `FEATURE ADDITION`, `FEATURE UPGRADE`, `HOTFIX`, `DEVLOG`, `EVENTO`, `COMUNIDADE`), pesquise por versão ou palavra-chave e clique em **Atualizar Feed** quando quiser forçar uma checagem imediata.\n  - **Comparação automática de versão:** cada Changelog exibe se a versão anunciada já está instalada no seu servidor ou direciona o Super Admin para a tela de atualização.\n- **Sincronização ao vivo, leitura offline e alertas na Central de Notificações:**\n  - **Impacto na experiência:** sempre que uma nova postagem ou versão é publicada no portal oficial, o servidor sincroniza em segundo plano, atualiza a tela conectada em tempo real e cria um aviso no ícone de sino (canto superior direito) para os usuários ativos — preservando cache local caso o ambiente esteja temporariamente sem internet.\n- **Nova Logo Oficial com inscrição `RPG DESK`:**\n  - **Onde aparece:** gravada na placa frontal da mesa tática na logo oficial da barra lateral, tela inicial, cabeçalhos do portal e ícones/executáveis do Windows e PWA.\n\nReúna seu grupo, confira as novidades direto na plataforma e prepare as próximas sessões!"
+    },
+    {
+      "id": "v0-4-0-feed-central-de-novidades",
+      "title": "Central de Novidades & Nova Identidade RPG Desk",
+      "subtitle": "Acompanhe lançamentos, notas de atualização e bastidores diretamente na plataforma",
+      "category": "feed",
+      "updateBadge": "FEATURE ADDITION",
+      "version": "0.4.0",
+      "pinned": false,
+      "publishedAt": "2026-12-10T01:08:00.000Z",
+      "coverImageUrl": null,
+      "relatedPostId": "v0-4-0-central-de-novidades",
+      "bodyMarkdown": "A versão **v0.4.0** inaugura um canal direto entre o desenvolvimento do **RPG Desk** e a sua mesa de jogo! Agora você acompanha tudo o que está chegando à plataforma sem precisar sair do app.\n\n## O que há de novo\n\n- **Novo Portal \"Novidades\" no menu lateral:** encontre em um só lugar os **Changelogs Oficiais** de cada versão e o **Feed & Devlog** com prévias de recursos em andamento, eventos e comunicados para a comunidade.\n- **Atualizações ao vivo:** o portal se sincroniza automaticamente quando há novos comunicados e envia um aviso na sua Central de Notificações sempre que uma novidade for publicada — mantendo leitura offline das postagens já carregadas.\n- **Comparação rápida com sua versão instalada:** veja facilmente se o seu servidor já está na versão anunciada ou se já existe uma atualização pronta para baixar.\n- **Nova identidade oficial:** a logo clássica da mesa e do d20 agora carrega oficialmente o emblema **RPG DESK** gravado em destaque na aplicação, no instalador e nos banners de lançamento.\n- **Acesso rápido nas Configurações:** na aba **Sobre**, adicionamos um atalho direto para abrir o Portal de Changelogs & Novidades a qualquer momento.\n\n[Ler Changelog Completo (v0.4.0)](#post=v0-4-0-central-de-novidades)"
     }
   ]
 }

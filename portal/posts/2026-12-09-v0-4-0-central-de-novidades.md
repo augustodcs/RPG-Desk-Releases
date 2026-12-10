@@ -5,17 +5,21 @@ subtitle: Acompanhe lançamentos, notas de atualização e bastidores diretament
 category: changelog
 updateBadge: FEATURE ADDITION
 version: 0.4.0
-pinned: true
+relatedPostId: v0-4-0-feed-central-de-novidades
+pinned: false
 publishedAt: 2026-12-09T22:08:00-03:00
 ---
-A versão **v0.4.0** inaugura um canal direto entre o desenvolvimento do **RPG Desk** e a sua mesa de jogo! Agora você acompanha tudo o que está chegando à plataforma sem precisar sair do app.
+A versão **v0.4.0** introduziu o portal nativo de novidades dentro do **RPG Desk** e consolidou a nova identidade visual oficial da plataforma em todas as janelas, ícones e instaladores.
 
-## O que há de novo
+## Recursos Adicionados e Impacto na Plataforma
 
-- **Novo Portal "Novidades" no menu lateral:** encontre em um só lugar os **Changelogs Oficiais** de cada versão e o **Feed & Devlog** com prévias de recursos em andamento, eventos e comunicados para a comunidade.
-- **Atualizações ao vivo:** o portal se sincroniza automaticamente quando há novos comunicados e envia um aviso na sua Central de Notificações sempre que uma novidade for publicada — mantendo leitura offline das postagens já carregadas.
-- **Comparação rápida com sua versão instalada:** veja facilmente se o seu servidor já está na versão anunciada ou se já existe uma atualização pronta para baixar.
-- **Nova identidade oficial:** a logo clássica da mesa e do d20 agora carrega oficialmente o emblema **RPG DESK** gravado em destaque na aplicação, no instalador e nos banners de lançamento.
-- **Acesso rápido nas Configurações:** na aba **Sobre**, adicionamos um atalho direto para abrir o Portal de Changelogs & Novidades a qualquer momento.
+- **Nova seção `Novidades` no menu lateral esquerdo (posicionada acima de `Social`):**
+  - **Onde acessar:** abra o menu lateral esquerdo e clique em **Novidades**, ou acesse o atalho **Ver Portal de Changelogs & Novidades** dentro de **Configurações → Sobre**.
+  - **Como usar:** alterne entre as abas **Feed & Devlog** (comunicados frequentes, eventos e bastidores) e **Changelogs Oficiais** (detalhamento das versões entregues), filtre pelos selos de tipo (`MAJOR UPDATE`, `FEATURE ADDITION`, `FEATURE UPGRADE`, `HOTFIX`, `DEVLOG`, `EVENTO`, `COMUNIDADE`), pesquise por versão ou palavra-chave e clique em **Atualizar Feed** quando quiser forçar uma checagem imediata.
+  - **Comparação automática de versão:** cada Changelog exibe se a versão anunciada já está instalada no seu servidor ou direciona o Super Admin para a tela de atualização.
+- **Sincronização ao vivo, leitura offline e alertas na Central de Notificações:**
+  - **Impacto na experiência:** sempre que uma nova postagem ou versão é publicada no portal oficial, o servidor sincroniza em segundo plano, atualiza a tela conectada em tempo real e cria um aviso no ícone de sino (canto superior direito) para os usuários ativos — preservando cache local caso o ambiente esteja temporariamente sem internet.
+- **Nova Logo Oficial com inscrição `RPG DESK`:**
+  - **Onde aparece:** gravada na placa frontal da mesa tática na logo oficial da barra lateral, tela inicial, cabeçalhos do portal e ícones/executáveis do Windows e PWA.
 
 Reúna seu grupo, confira as novidades direto na plataforma e prepare as próximas sessões!

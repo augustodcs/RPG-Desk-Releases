@@ -77,6 +77,7 @@ export function parseMarkdownPost(rawContent, fileName) {
   const publishedAtRaw = String(meta.publishedAt ?? '').trim();
   const pinned = String(meta.pinned ?? '').trim().toLowerCase() === 'true';
   const coverImageUrl = assertSafeHttpsUrl(meta.coverImageUrl, 'coverImageUrl', fileName);
+  const relatedPostIdRaw = String(meta.relatedPostId ?? '').trim();
 
   if (!id || !/^[a-z0-9][a-z0-9-]{1,80}$/.test(id)) {
     throw new Error(`[${fileName}] "id" obrigatório deve usar apenas minúsculas, números e hífen.`);
@@ -94,6 +95,9 @@ export function parseMarkdownPost(rawContent, fileName) {
   }
   if (versionRaw && !/^\d+\.\d+\.\d+(?:-\d+)?$/.test(versionRaw)) {
     throw new Error(`[${fileName}] "version" inválida: "${versionRaw}"`);
+  }
+  if (relatedPostIdRaw && !/^[a-z0-9][a-z0-9-]{1,80}$/.test(relatedPostIdRaw)) {
+    throw new Error(`[${fileName}] "relatedPostId" inválido: "${relatedPostIdRaw}"`);
   }
   const parsedDate = new Date(publishedAtRaw);
   if (!publishedAtRaw || Number.isNaN(parsedDate.getTime())) {
@@ -116,6 +120,7 @@ export function parseMarkdownPost(rawContent, fileName) {
     pinned,
     publishedAt: parsedDate.toISOString(),
     coverImageUrl,
+    relatedPostId: relatedPostIdRaw || null,
     bodyMarkdown: body,
   };
 }
