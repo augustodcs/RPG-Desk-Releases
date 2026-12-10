@@ -6,7 +6,7 @@ category: feed
 updateBadge: FEATURE ADDITION
 version: 0.5.0
 relatedPostId: v0-5-0-changelog-comunidade-social
-pinned: true
+pinned: false
 publishedAt: 2026-12-10T02:14:00-03:00
 ---
 A versão **v0.5.0** transforma o **RPG Desk** em uma verdadeira comunidade para sua mesa viver o RPG mesmo entre uma sessão e outra!

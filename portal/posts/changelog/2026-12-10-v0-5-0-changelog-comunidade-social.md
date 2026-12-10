@@ -6,7 +6,7 @@ category: changelog
 updateBadge: FEATURE ADDITION
 version: 0.5.0
 relatedPostId: v0-5-0-feed-comunidade-social
-pinned: true
+pinned: false
 publishedAt: 2026-12-10T02:14:00-03:00
 ---
 A atualização **v0.5.0** expande o **RPG Desk** com uma rede social completa voltada para Mestres e Jogadores, conectando descoberta de pessoas, acervo pessoal, conversas em tempo real e comunidades organizadas — além de promover melhorias visuais nas capas do portal.
