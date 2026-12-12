@@ -6,7 +6,7 @@ category: changelog
 updateBadge: FEATURE UPGRADE
 version: 0.5.1
 relatedPostId: v0-5-1-feed-meu-perfil-comunidade
-pinned: true
+pinned: false
 publishedAt: 2026-12-10T11:09:00-03:00
 ---
 A versão **v0.5.1** entrega um upgrade focado na experiência pessoal e na fluidez da área **Comunidade** do **RPG Desk**.

@@ -6,7 +6,7 @@ category: feed
 updateBadge: FEATURE UPGRADE
 version: 0.5.1
 relatedPostId: v0-5-1-changelog-meu-perfil-comunidade
-pinned: true
+pinned: false
 publishedAt: 2026-12-10T11:09:00-03:00
 ---
 A atualização **v0.5.1** aprimora a área **Comunidade** do **RPG Desk**, trazendo um espaço próprio completo para sua conta e deixando o dia a dia entre contatos, feed e Clãs ainda mais fluido!
