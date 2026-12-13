@@ -6,7 +6,7 @@ category: changelog
 updateBadge: FEATURE UPGRADE
 version: 0.5.2
 relatedPostId: v0-5-2-feed-otimizacao-e-armazenamento
-pinned: true
+pinned: false
 publishedAt: 2026-12-12T15:56:00-03:00
 ---
 A versão **v0.5.2** entrega um pacote amplo de otimizações de desempenho, economia de banda em tempo real e manutenção segura de armazenamento para anfitriões da plataforma.

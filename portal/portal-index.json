@@ -1,7 +1,33 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-12T18:56:00.000Z",
+  "generatedAt": "2026-12-13T00:33:00.000Z",
   "posts": [
+    {
+      "id": "v0-5-3-changelog-mesa-tatica-e-campanha-zip",
+      "title": "Rabiscos Táticos, Playlist de Cenas, Soundboard & Campanha Portátil",
+      "subtitle": "Desenho livre ao vivo no mapa, iniciativa em lote, alternância rápida de cenas com fichas cronológicas, atalhos de som e campanha completa em .zip",
+      "category": "changelog",
+      "updateBadge": "FEATURE UPGRADE",
+      "version": "0.5.3",
+      "pinned": true,
+      "publishedAt": "2026-12-13T00:33:00.000Z",
+      "coverImageUrl": null,
+      "relatedPostId": "v0-5-3-feed-mesa-tatica-e-campanha-zip",
+      "bodyMarkdown": "A versão **v0.5.3** adiciona cinco ferramentas aguardadas para agilizar combates, narração ao vivo, troca de cenários e portabilidade completa de campanhas no **RPG Desk**.\n\n## Novidades e Melhorias da Sessão de Mesa\n\n- **Desenho Livre & Anotações Táticas Temporárias no Mapa:**\n  - **Onde acessar:** no Modo Jogo do mapa (tático ou macro), clique no novo botão **Desenhar**.\n  - **Como usar:** escolha entre **Livre**, **Seta**, **Círculo**, **Caixa**, **Texto** ou **Borracha**, personalize cor e espessura e rabisque planos táticos em tempo real (todos os traços públicos aparecem imediatamente na mesa e no **Modo TV**).\n  - **Controle do Mestre:** alterne entre desenhos **Visível (Mesa + TV)** e **Só Mestre**, libere ou trave a participação dos jogadores com um clique (**Jogadores: Liberado / Travado**) e limpe os seus próprios desenhos ou toda a cena quando a luta terminar.\n- **Iniciativa em Lote ao Abrir Combate:**\n  - **Onde acessar:** painel lateral **Turnos & Clima -> Rastreador de Iniciativa**.\n  - **Como usar:** clique em **Selecionar Fichas** para marcar ou desmarcar participantes da cena (filtros *Na Cena*, *Só PCs*, *Todos*) ou clique direto em **Rolar Iniciativa para Todos**. A plataforma usa automaticamente o atributo configurado como Iniciativa na ficha (ou modificador de Destreza como fallback) e exibe o detalhamento de cada dado rolado. Com o combate já aberto, use **+ Lote** para inserir reforços na ordem sem reiniciar a rodada.\n- **Painel Rápido de Cenas (Playlist de Mapas & Elenco Cronológico):**\n  - **Onde acessar:** no cabeçalho superior do mapa (perfil Mestre), clique em **Cenas**.\n  - **Como usar:** escolha o comportamento padrão ao trocar de cena (**PCs + Companheiros**, **Somente PCs** ou **Não puxar**) e clique em **Ativar Cena** para alternar o mapa e sincronizar o **Modo TV** em 1 clique. Na coluna ao lado, pesquise e visualize todas as fichas da campanha com **PV**, **CA** e **condições atualizadas cronologicamente** entre capítulos, podendo clicar em **Puxar p/ Cena** para trazer qualquer criatura individualmente preservando seu estado atual.\n- **Soundboard Rápido & Atalhos de Teclado para o Mestre:**\n  - **Onde acessar:** no cabeçalho da aventura, ao lado de **Áudio**, clique no novo botão **⚡ SFX** ou abra a aba de **Efeitos (SFX)**.\n  - **Como usar:** vincule atalhos **Alt+1** até **Alt+9** tanto para os presets nativos quanto para qualquer efeito personalizado da campanha. Durante a narração (sem estar digitando em campos de texto), pressione `Alt+1..9` a qualquer momento para disparar o efeito mesmo com a barra fechada — ou digite diretamente `1..9` enquanto o painel rápido **⚡ SFX** estiver aberto (`Alt+M` silencia/ativa a música).\n- **Exportação e Importação Completa de Campanha em `.zip`:**\n  - **Onde acessar:** abra uma campanha e clique em **Exportar (.zip)** no cabeçalho para baixar o pacote portátil completo (aventuras, mapas, desenhos, moldes, fichas, missões, mural, trilha/SFX locais e todas as imagens). Para restaurar em outro computador ou duplicar um universo, vá ao **Hub de Campanhas** e clique em **Importar (.zip)**.\n- **Campo de Treinamento Atualizado:**\n  - As lições de **Fichas/Rolador**, **Elenco/Áudio** e **Visão/Modo TV** foram atualizadas para explicar as novas ferramentas de desenho, iniciativa em lote, playlist de cenas, atalhos SFX e migração `.zip`."
+    },
+    {
+      "id": "v0-5-3-feed-mesa-tatica-e-campanha-zip",
+      "title": "Rabiscos Táticos, Playlist de Cenas, Soundboard & Campanha Portátil",
+      "subtitle": "Desenho livre ao vivo no mapa, iniciativa em lote, alternância rápida de cenas com fichas cronológicas, atalhos de som e campanha completa em .zip",
+      "category": "feed",
+      "updateBadge": "FEATURE UPGRADE",
+      "version": "0.5.3",
+      "pinned": true,
+      "publishedAt": "2026-12-13T00:33:00.000Z",
+      "coverImageUrl": null,
+      "relatedPostId": "v0-5-3-changelog-mesa-tatica-e-campanha-zip",
+      "bodyMarkdown": "A atualização **v0.5.3** traz cinco melhorias diretas para o ritmo da sua mesa ao vivo e para levar suas campanhas inteiras com segurança para qualquer computador!\n\n## Destaques da v0.5.3\n\n- **Desenho Livre no Mapa:** trace setas, círculos, caixas, rabiscos livres e anotações de texto direto sobre mapas táticos ou macro — com visualização simultânea no Modo TV e controle do Mestre sobre permissões dos jogadores.\n- **Iniciativa em Lote no Combate:** selecione quais combatentes entram e clique em **Rolar Iniciativa para Todos** usando automaticamente o atributo de Iniciativa da ficha, com detalhamento de cada rolagem e reforços em lote no meio da luta.\n- **Painel Rápido de Cenas (Playlist):** troque de mapa preparando o Modo TV em 1 clique, puxe o grupo padrão ou escolha qualquer ficha da campanha individualmente preservando **PV** e condições cronológicas entre capítulos.\n- **Soundboard Rápido & Atalhos:** configure teclas `Alt+1..9` para seus efeitos sonoros e dispare tudo sem sair do mapa pelo botão compacto **SFX** (`Alt+M` silencia a trilha sonora).\n- **Campanha Completa em `.zip`:** exporte e importe campanhas inteiras entre PCs levando aventuras, mapas, imagens de tokens, áudios locais, desenhos, missões e fichas em um único pacote.\n\n[Ler Changelog Completo (v0.5.3)](#post=v0-5-3-changelog-mesa-tatica-e-campanha-zip)"
+    },
     {
       "id": "v0-5-2-changelog-otimizacao-e-armazenamento",
       "title": "Mesa Mais Leve, Carregamento Ágil & Faxina Inteligente",
@@ -9,7 +35,7 @@
       "category": "changelog",
       "updateBadge": "FEATURE UPGRADE",
       "version": "0.5.2",
-      "pinned": true,
+      "pinned": false,
       "publishedAt": "2026-12-12T18:56:00.000Z",
       "coverImageUrl": null,
       "relatedPostId": "v0-5-2-feed-otimizacao-e-armazenamento",
@@ -22,7 +48,7 @@
       "category": "feed",
       "updateBadge": "FEATURE UPGRADE",
       "version": "0.5.2",
-      "pinned": true,
+      "pinned": false,
       "publishedAt": "2026-12-12T18:56:00.000Z",
       "coverImageUrl": null,
       "relatedPostId": "v0-5-2-changelog-otimizacao-e-armazenamento",

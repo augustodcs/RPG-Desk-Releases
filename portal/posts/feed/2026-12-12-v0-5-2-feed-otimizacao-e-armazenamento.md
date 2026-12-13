@@ -6,7 +6,7 @@ category: feed
 updateBadge: FEATURE UPGRADE
 version: 0.5.2
 relatedPostId: v0-5-2-changelog-otimizacao-e-armazenamento
-pinned: true
+pinned: false
 publishedAt: 2026-12-12T15:56:00-03:00
 ---
 A atualização **v0.5.2** deixa o **RPG Desk** perceptivelmente mais leve e responsivo, reduzindo o tempo de carregamento ao entrar em uma aventura e dando aos anfitriões ferramentas seguras para manter o servidor enxuto!
