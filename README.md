@@ -3,7 +3,7 @@
 Bem-vindo ao repositório oficial de distribuição do **RPG Desk**, uma plataforma completa para organizar e jogar aventuras de RPG de mesa em tempo real — tanto presencialmente na sua rede local (Wi-Fi / LAN / Modo TV) quanto remotamente com amigos através de túnel seguro (HTTPS).
 
 > **Direitos Autorais:** Copyright © 2026 **Daniel Augusto de Campos da Silva**. Todos os direitos reservados.  
-> Este repositório hospeda exclusivamente os **instaladores e pacotes compilados oficiais**. Consulte o arquivo [`LICENSE`](./LICENSE) para os termos de uso.
+> Este repositório hospeda exclusivamente os **instaladores e pacotes compilados oficiais**. Consulte o arquivo [`LICENSE`](https://github.com/augustodcs/RPG-Desk-Releases/blob/main/LICENSE.txt) para os termos de uso.
 
 ---
 
